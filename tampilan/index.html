@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Lowongan Magang & Karier</title>
+    <link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="wadah nav-isi">
+            <a href="index.html" class="logo">PortalKarier</a>
+            <nav class="nav-menu">
+                <a href="index.html" class="aktif">Lowongan</a>
+                <a href="dasbor.html">Dasbor</a>
+                <a href="masuk.html" class="tombol-kecil">Masuk / Daftar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wadah">
+        <section class="hero">
+            <h1>Temukan Peluang Magang & Karier</h1>
+            <p>Cari posisi berdasarkan judul, nama perusahaan, lokasi, atau tipe lowongan.</p>
+        </section>
+
+        <!-- Form Pencarian & Filter -->
+        <form id="form-cari" class="bar-cari">
+            <input
+                type="text"
+                id="input-cari"
+                placeholder="Cari posisi, perusahaan, atau kota (misal: Linux, Bandung)..."
+            >
+            <select id="filter-tipe">
+                <option value="">Semua Tipe</option>
+                <option value="Magang">Magang</option>
+                <option value="Karier">Karier</option>
+            </select>
+            <button type="submit" class="tombol-utama">Cari</button>
+        </form>
+
+        <p id="status-muat" class="pesan-info">Memuat daftar lowongan...</p>
+        <section id="daftar-lowongan" class="grid-lowongan"></section>
+
+        <!-- Bagian Cek Status Lamaran (Tanpa Login) -->
+        <section class="kotak-cek-status">
+            <h2>Cek Status Lamaran</h2>
+            <p class="meta">Sudah mengirim lamaran? Masukkan alamat email atau kode lamaran (contoh: LMR-...) Anda.</p>
+            <form id="form-cek-status" class="bar-cari">
+                <input
+                    type="text"
+                    id="input-cek-status"
+                    required
+                    placeholder="Masukkan email atau kode lamaran..."
+                >
+                <button type="submit" class="tombol-utama">Cek Status</button>
+            </form>
+            <div id="hasil-cek-status"></div>
+        </section>
+    </main>
+
+    <script src="aplikasi.js"></script>
+</body>
+</html>

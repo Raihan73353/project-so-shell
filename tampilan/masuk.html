@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk & Daftar - PortalKarier</title>
+    <link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="wadah nav-isi">
+            <a href="index.html" class="logo">PortalKarier</a>
+            <nav class="nav-menu">
+                <a href="index.html">Lowongan</a>
+                <a href="dasbor.html">Dasbor</a>
+                <a href="masuk.html" class="tombol-kecil aktif">Masuk / Daftar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wadah halaman-auth">
+        <section class="kotak-auth">
+            <!-- Tombol perpindahan Tab -->
+            <div class="tab-auth">
+                <button type="button" id="tab-masuk" class="tab-tombol aktif">Masuk</button>
+                <button type="button" id="tab-daftar" class="tab-tombol">Daftar Akun</button>
+            </div>
+
+            <!-- Kotak notifikasi sukses / error -->
+            <div id="pesan-auth" class="kotak-pesan tersembunyi"></div>
+
+            <!-- FORM 1: MASUK -->
+            <form id="form-masuk" class="form-auth">
+                <div class="grup-input">
+                    <label for="masuk-email">Email</label>
+                    <input type="email" id="masuk-email" required placeholder="contoh@email.com">
+                </div>
+                <div class="grup-input">
+                    <label for="masuk-password">Kata Sandi</label>
+                    <input type="password" id="masuk-password" required placeholder="Masukkan kata sandi">
+                </div>
+                <button type="submit" class="tombol-utama tombol-penuh">Masuk</button>
+            </form>
+
+            <!-- FORM 2: DAFTAR AKUN BARU -->
+            <form id="form-daftar" class="form-auth tersembunyi">
+                <div class="grup-input">
+                    <label for="daftar-peran">Daftar Sebagai</label>
+                    <select id="daftar-peran" required>
+                        <option value="perusahaan">Perusahaan (Pemasang Lowongan)</option>
+                    </select>
+                </div>
+                <div class="grup-input">
+                    <label for="daftar-nama">Nama Perusahaan</label>
+                    <input type="text" id="daftar-nama" required placeholder="Misal: PT Maju Jaya">
+                </div>
+                <div class="grup-input">
+                    <label for="daftar-email">Email</label>
+                    <input type="email" id="daftar-email" required placeholder="contoh@email.com">
+                </div>
+                <div class="grup-input">
+                    <label for="daftar-password">Kata Sandi (minimal 6 karakter)</label>
+                    <input type="password" id="daftar-password" required minlength="6" placeholder="Minimal 6 karakter">
+                </div>
+                <button type="submit" class="tombol-utama tombol-penuh">Daftar Sekarang</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="aplikasi.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "LMR-1796188981-21222",
+    "id_lowongan": "LWG-1796187566-3438",
+    "id_perusahaan": "USR-1796186357-10426",
+    "judul_lowongan": "uuuu",
+    "perusahaan": "PT gelas",
+    "nama_pelamar": "hann",
+    "email": "hann@gmail.com",
+    "telepon": "08080808",
+    "link_cv": "",
+    "pesan": "gak ada",
+    "status": "Diterima",
+    "tanggal": "2026-12-02 12:23"
+  },
+  {
+    "id": "LMR-1796189666-2595",
+    "id_lowongan": "LWG-1796187566-3438",
+    "id_perusahaan": "USR-1796186357-10426",
+    "judul_lowongan": "uuuu",
+    "perusahaan": "PT gelas",
+    "nama_pelamar": "uu",
+    "email": "uuu@gmail.com",
+    "telepon": "9888880",
+    "link_cv": "",
+    "pesan": "hahaha",
+    "status": "Ditolak",
+    "tanggal": "2026-12-02 12:34"
+  },
+  {
+    "id": "LMR-1796189695-2658",
+    "id_lowongan": "LWG-1796187566-3438",
+    "id_perusahaan": "USR-1796186357-10426",
+    "judul_lowongan": "uuuu",
+    "perusahaan": "PT gelas",
+    "nama_pelamar": "sasa",
+    "email": "sasa@gmail.com",
+    "telepon": "09098787",
+    "link_cv": "",
+    "pesan": "sasa",
+    "status": "Diterima",
+    "tanggal": "2026-12-02 12:34"
+  }
+]

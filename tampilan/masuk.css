@@ -1,0 +1,115 @@
+/* Halaman Login & Registrasi */
+.halaman-auth {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.kotak-auth {
+    width: 100%;
+    max-width: 440px;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.tab-auth {
+    display: flex;
+    border-bottom: 1px solid #e5e7eb;
+    margin-bottom: 20px;
+}
+
+.tab-tombol {
+    flex: 1;
+    padding: 10px;
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #6b7280;
+    cursor: pointer;
+}
+
+.tab-tombol.aktif {
+    color: #2563eb;
+    border-bottom-color: #2563eb;
+}
+
+.form-auth {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.grup-input {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.grup-input label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #374151;
+}
+
+.grup-input input,
+.grup-input select,
+.grup-input textarea {
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.tombol-penuh {
+    width: 100%;
+    margin-top: 6px;
+}
+
+.kotak-pesan {
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 0.9rem;
+}
+
+.pesan-sukses {
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+.pesan-error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+.tersembunyi {
+    display: none !important;
+}
+
+.info-user-nav {
+    font-size: 0.88rem;
+    color: #374151;
+    font-weight: 600;
+}
+
+.tombol-keluar {
+    background-color: #ef4444;
+    color: #ffffff;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.tombol-keluar:hover {
+    background-color: #dc2626;
+}

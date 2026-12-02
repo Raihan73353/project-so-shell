@@ -1,0 +1,74 @@
+/* Formulir Lamaran di detail.html */
+.bagian-form-lamar {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.bagian-form-lamar h3 {
+    margin-bottom: 14px;
+}
+
+.form-lamar {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 600px;
+}
+
+.form-lamar textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* Bagian Cek Status Lamaran di index.html */
+.kotak-cek-status {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 48px;
+}
+
+.kotak-cek-status h2 {
+    font-size: 1.25rem;
+    margin-bottom: 4px;
+}
+
+.kotak-cek-status .bar-cari {
+    margin-top: 14px;
+    margin-bottom: 14px;
+}
+
+.daftar-status {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.item-status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 14px;
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.badge-menunggu {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.badge-diterima {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.badge-ditolak {
+    background-color: #fee2e2;
+    color: #991b1b;
+}

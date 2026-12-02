@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dasbor — Portal Karier</title>
+    <link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="wadah nav-isi">
+            <a href="index.html" class="logo">Portal Karier</a>
+            <nav class="nav-menu">
+                <a href="index.html">Lowongan</a>
+                <a href="masuk.html">Masuk Perusahaan</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wadah">
+        <section class="header-dasbor">
+            <div>
+                <h1 id="judul-dasbor">Dasbor Pengelolaan</h1>
+                <p id="subjudul-dasbor" class="meta">Memuat profil akun...</p>
+            </div>
+            <span id="badge-peran-dasbor" class="badge badge-karier">Perusahaan</span>
+        </section>
+
+        <!-- Ringkasan Statistik -->
+        <section class="grid-statistik">
+            <div class="kartu-stat">
+                <span class="label-stat">Total Lowongan</span>
+                <strong id="stat-total-lowongan">0</strong>
+            </div>
+            <div class="kartu-stat">
+                <span class="label-stat">Lowongan Aktif</span>
+                <strong id="stat-lowongan-aktif">0</strong>
+            </div>
+            <div class="kartu-stat">
+                <span class="label-stat">Total Pelamar</span>
+                <strong id="stat-total-pelamar">0</strong>
+            </div>
+            <div class="kartu-stat">
+                <span class="label-stat">Menunggu Review</span>
+                <strong id="stat-menunggu">0</strong>
+            </div>
+        </section>
+
+        <!-- Tab Navigasi Dasbor -->
+        <div class="tab-dasbor">
+            <button type="button" id="tab-dasbor-lowongan" class="tombol-tab aktif">Kelola Lowongan</button>
+            <button type="button" id="tab-dasbor-pelamar" class="tombol-tab">Pelamar Masuk</button>
+        </div>
+
+        <!-- Panel 1: Kelola Lowongan -->
+        <section id="panel-dasbor-lowongan" class="panel-dasbor">
+            <div class="kartu-bagian">
+                <h2>Publikasikan Lowongan Baru</h2>
+                <div id="pesan-dasbor-lowongan" class="kotak-pesan tersembunyi"></div>
+                <form id="form-tambah-lowongan" class="form-dasbor">
+                    <div class="baris-form">
+                        <div class="grup-input">
+                            <label for="lwg-judul">Judul Posisi</label>
+                            <input type="text" id="lwg-judul" required placeholder="Contoh: Junior Web Developer">
+                        </div>
+                        <div class="grup-input">
+                            <label for="lwg-tipe">Tipe Lowongan</label>
+                            <select id="lwg-tipe" required>
+                                <option value="Karier">Karier (Full-time / Kontrak)</option>
+                                <option value="Magang">Magang</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="baris-form">
+                        <div class="grup-input">
+                            <label for="lwg-lokasi">Lokasi</label>
+                            <input type="text" id="lwg-lokasi" required placeholder="Contoh: Jakarta / Remote">
+                        </div>
+                        <div class="grup-input">
+                            <label for="lwg-gaji">Gaji / Uang Saku</label>
+                            <input type="text" id="lwg-gaji" placeholder="Contoh: Rp 6.000.000 - Rp 8.000.000">
+                        </div>
+                    </div>
+
+                    <!-- Khusus Admin: bisa mengisi nama perusahaan berbeda -->
+                    <div id="grup-input-perusahaan" class="grup-input tersembunyi">
+                        <label for="lwg-perusahaan">Nama Perusahaan (Opsional untuk Admin)</label>
+                        <input type="text" id="lwg-perusahaan" placeholder="Kosongkan untuk memakai nama akun Anda">
+                    </div>
+
+                    <div class="grup-input">
+                        <label for="lwg-deskripsi">Deskripsi & Kualifikasi</label>
+                        <textarea id="lwg-deskripsi" required placeholder="Tuliskan tanggung jawab pekerjaan, persyaratan, dan benefit..."></textarea>
+                    </div>
+
+                    <div>
+                        <button type="submit" id="tombol-simpan-lowongan" class="tombol-utama">Publikasikan Lowongan</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="kartu-bagian">
+                <h2>Daftar Lowongan</h2>
+                <div class="wadah-tabel">
+                    <table class="tabel-data">
+                        <thead>
+                            <tr>
+                                <th>Posisi & Perusahaan</th>
+                                <th>Tipe</th>
+                                <th>Lokasi</th>
+                                <th>Status</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabel-lowongan-dasbor">
+                            <tr><td colspan="5" class="teks-tengah meta">Memuat data lowongan...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Panel 2: Pelamar Masuk -->
+        <section id="panel-dasbor-pelamar" class="panel-dasbor tersembunyi">
+            <div class="kartu-bagian">
+                <h2>Daftar Pelamar Masuk</h2>
+                <div id="pesan-dasbor-pelamar" class="kotak-pesan tersembunyi"></div>
+                <div class="wadah-tabel">
+                    <table class="tabel-data">
+                        <thead>
+                            <tr>
+                                <th>Pelamar & Kontak</th>
+                                <th>Lowongan Dilamar</th>
+                                <th>CV & Catatan</th>
+                                <th>Status</th>
+                                <th>Keputusan</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabel-pelamar-dasbor">
+                            <tr><td colspan="5" class="teks-tengah meta">Memuat daftar pelamar...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="aplikasi.js"></script>
+</body>
+</html>

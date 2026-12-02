@@ -1,0 +1,44 @@
+[
+  {
+    "id": "LWG-001",
+    "judul": "Magang Frontend Developer",
+    "perusahaan": "PT Teknologi Nusantara",
+    "tipe": "Magang",
+    "lokasi": "Jakarta Selatan (Hybrid)",
+    "gaji": "Rp 3.500.000 / bulan",
+    "deskripsi": "Membantu pengembangan antarmuka web menggunakan HTML, CSS, dan JavaScript.",
+    "status": "aktif"
+  },
+  {
+    "id": "LWG-002",
+    "judul": "Junior Linux System Administrator",
+    "perusahaan": "CV Awan Mandiri",
+    "tipe": "Karier",
+    "lokasi": "Bandung (WFO)",
+    "gaji": "Rp 6.500.000 / bulan",
+    "deskripsi": "Mengelola server Ubuntu, otomatisasi skrip Bash, dan pemantauan jaringan.",
+    "status": "aktif"
+  },
+  {
+    "id": "LWG-1796186687-20161",
+    "id_perusahaan": "USR-1796186357-10426",
+    "judul": "haha",
+    "perusahaan": "PT gelas",
+    "tipe": "Karier",
+    "lokasi": "jaja",
+    "gaji": "900000",
+    "deskripsi": "haha",
+    "status": "aktif"
+  },
+  {
+    "id": "LWG-1796187566-3438",
+    "id_perusahaan": "USR-1796186357-10426",
+    "judul": "uuuu",
+    "perusahaan": "PT gelas",
+    "tipe": "Karier",
+    "lokasi": "uuuu",
+    "gaji": "9000000",
+    "deskripsi": "ajaja",
+    "status": "aktif"
+  }
+]
